@@ -1,0 +1,81 @@
+languages 127 cells 635
+
+NFC cheaper than raw by >0.1%:
+  ben mistral_nemo -4.781 -5.382 -4.221
+  ewe mistral_nemo -0.12 -0.234 -0.039
+  hin gptoss -0.149 -0.211 -0.095
+  hin gemma3 -0.219 -0.291 -0.152
+  hin deepseek_v4 -0.24 -0.301 -0.18
+  hin mistral_nemo -0.124 -0.163 -0.089
+  pan gemma3 -0.141 -0.189 -0.105
+  pan mistral_nemo -0.432 -0.529 -0.346
+  yor gptoss -23.18 -25.59 -20.513
+  yor gemma3 -15.634 -17.378 -13.746
+  yor llama3_2 -12.009 -13.389 -10.541
+  yor deepseek_v4 -9.836 -11.004 -8.6
+  yor mistral_nemo -28.365 -30.989 -25.42
+
+NFC dearer than raw by >0.1%:
+  ben gptoss 0.963 0.817 1.126
+  ben gemma3 0.437 0.334 0.551
+  ben llama3_2 1.401 1.225 1.583
+  ben deepseek_v4 0.188 0.148 0.231
+  pan llama3_2 0.426 0.343 0.519
+  pan deepseek_v4 0.128 0.094 0.167
+
+cells within 0.1%: 616
+NFD cheaper than NFC (<-0.05%): [('mar', 'mistral_nemo', '-0.056'), ('ven', 'gemma3', '-2.536'), ('ven', 'llama3_2', '-0.833'), ('ven', 'mistral_nemo', '-0.613')]
+mean NFD penalty >=10%: 41  >=50%: 3
+top: [('kor', 630), ('vie', 150), ('ces', 51), ('hun', 39), ('ell', 38), ('yor', 33), ('slk', 31), ('tuk', 30), ('tur', 30), ('ron', 27)]
+
+NFC vs whole-nukta form:
+  NTREX-128 ben gptoss 1.843 1.698 2.0
+  NTREX-128 ben gemma3 0.838 0.686 0.995
+  NTREX-128 ben llama3_2 2.665 2.555 2.773
+  NTREX-128 ben deepseek_v4 0.366 0.304 0.431
+  NTREX-128 ben mistral_nemo -8.552 -8.92 -8.187
+  NTREX-128 hin gptoss -0.312 -0.4 -0.232
+  NTREX-128 hin gemma3 -0.503 -0.594 -0.411
+  NTREX-128 hin llama3_2 -0.163 -0.224 -0.102
+  NTREX-128 hin deepseek_v4 -0.584 -0.647 -0.521
+  NTREX-128 hin mistral_nemo -0.309 -0.369 -0.251
+  NTREX-128 pan gptoss 0.09 0.07 0.11
+  NTREX-128 pan gemma3 -0.542 -0.603 -0.487
+  NTREX-128 pan llama3_2 1.478 1.386 1.569
+  NTREX-128 pan deepseek_v4 0.422 0.367 0.48
+  NTREX-128 pan mistral_nemo -1.487 -1.58 -1.394
+  UDHR ben gptoss 1.192  
+  UDHR ben gemma3 0.295  
+  UDHR ben llama3_2 1.755  
+  UDHR ben deepseek_v4 0.534  
+  UDHR ben mistral_nemo -5.737  
+  UDHR hin gptoss 0.119  
+  UDHR hin gemma3 -0.07  
+  UDHR hin llama3_2 -0.067  
+  UDHR hin deepseek_v4 -0.45  
+  UDHR hin mistral_nemo -0.051  
+  UDHR pan gptoss 0.16  
+  UDHR pan gemma3 -0.531  
+  UDHR pan llama3_2 1.525  
+  UDHR pan deepseek_v4 0.653  
+  UDHR pan mistral_nemo -1.605  
+  UD PUD hin gptoss -0.198  
+  UD PUD hin gemma3 -0.228  
+  UD PUD hin llama3_2 0.101  
+  UD PUD hin deepseek_v4 -0.201  
+  UD PUD hin mistral_nemo -0.095  
+  UD HDTB hin gptoss -0.323  
+  UD HDTB hin gemma3 -0.353  
+  UD HDTB hin llama3_2 0.101  
+  UD HDTB hin deepseek_v4 -0.304  
+  UD HDTB hin mistral_nemo -0.076  
+  UD BRU ben gptoss 0.399  
+  UD BRU ben gemma3 0.0  
+  UD BRU ben llama3_2 2.706  
+  UD BRU ben deepseek_v4 -0.325  
+  UD BRU ben mistral_nemo -6.383  
+
+Yoruba outside NTREX, NFC vs raw: [('UDHR', 'gptoss', '0.0'), ('UDHR', 'gemma3', '0.0'), ('UDHR', 'llama3_2', '0.0'), ('UDHR', 'deepseek_v4', '0.0'), ('UDHR', 'mistral_nemo', '0.0'), ('UDHR', 'qwen3', '0.0'), ('UDHR', 'command_r_plus', '0.0'), ('UD YTB', 'gptoss', '0.0'), ('UD YTB', 'gemma3', '0.0'), ('UD YTB', 'llama3_2', '0.0'), ('UD YTB', 'deepseek_v4', '0.0'), ('UD YTB', 'mistral_nemo', '0.0'), ('UD YTB', 'qwen3', '0.0'), ('UD YTB', 'command_r_plus', '0.0'), ('MasakhaNEWS', 'gptoss', '-0.256'), ('MasakhaNEWS', 'gemma3', '-0.112'), ('MasakhaNEWS', 'llama3_2', '-0.041'), ('MasakhaNEWS', 'deepseek_v4', '0.006'), ('MasakhaNEWS', 'mistral_nemo', '-0.195'), ('MasakhaNEWS', 'qwen3', '0.0'), ('MasakhaNEWS', 'command_r_plus', '0.0')]
+
+non-NFC lines >1%: [('NTREX-128', 'ben', '59.34'), ('NTREX-128', 'ewe', '3.46'), ('NTREX-128', 'hin', '23.69'), ('NTREX-128', 'mey', '2.75'), ('NTREX-128', 'mya', '68.95'), ('NTREX-128', 'pan', '28.14'), ('NTREX-128', 'shi', '1.35'), ('NTREX-128', 'yor', '65.65'), ('UDHR', 'ben', '2.11'), ('UDHR', 'hin', '29.79'), ('UDHR', 'pan', '52.69'), ('MasakhaNEWS', 'yor', '6.81')]
+NTREX files with 0 non-NFC lines: 106

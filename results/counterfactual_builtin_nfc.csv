@@ -1,0 +1,33 @@
+tokenizer,corpus,lang,nfc,whole,nfc_vs_whole_pct
+command_r_plus,NTREX-128,ben,283241,282704,0.19
+command_r_plus,NTREX-128,hin,174282,176091,-1.027
+command_r_plus,NTREX-128,mar,198403,198405,-0.001
+command_r_plus,NTREX-128,nep,181556,181562,-0.003
+command_r_plus,NTREX-128,pan,396714,390945,1.476
+command_r_plus,NTREX-128,vie,69479,69479,0.0
+command_r_plus,NTREX-128,yor,153841,153841,0.0
+command_r_plus,UDHR,ben,11253,11248,0.044
+command_r_plus,UDHR,hin,7974,8029,-0.685
+command_r_plus,UDHR,pan,17672,17407,1.522
+command_r_plus,UDHR,yor,9089,9089,0.0
+command_r_plus,UD PUD,hin,74543,74812,-0.36
+command_r_plus,UD HDTB,hin,113487,114053,-0.496
+command_r_plus,UD BRU,ben,1380,1374,0.437
+command_r_plus,UD YTB,yor,19935,19935,0.0
+command_r_plus,MasakhaNEWS,yor,406609,406610,-0.0
+qwen3,NTREX-128,ben,260990,252168,3.498
+qwen3,NTREX-128,hin,242094,240391,0.708
+qwen3,NTREX-128,mar,250213,250207,0.002
+qwen3,NTREX-128,nep,235270,235257,0.006
+qwen3,NTREX-128,pan,371111,367415,1.006
+qwen3,NTREX-128,vie,76070,76070,0.0
+qwen3,NTREX-128,yor,163295,163295,0.0
+qwen3,UDHR,ben,10373,10144,2.257
+qwen3,UDHR,hin,10696,10659,0.347
+qwen3,UDHR,pan,16640,16473,1.014
+qwen3,UDHR,yor,9479,9479,0.0
+qwen3,UD PUD,hin,102349,102107,0.237
+qwen3,UD HDTB,hin,154358,153813,0.354
+qwen3,UD BRU,ben,1334,1294,3.091
+qwen3,UD YTB,yor,21203,21203,0.0
+qwen3,MasakhaNEWS,yor,431116,431117,-0.0
